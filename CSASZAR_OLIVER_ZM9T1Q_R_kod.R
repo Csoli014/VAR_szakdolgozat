@@ -16,7 +16,7 @@
 #  GMI-használat. A kód megírásában a Claude (Anthropic) generatív MI
 #  segített, főleg a kódolás közbeni elakadásoknál. Nagyobb szerepe a 4.3
 #  különbségek különbsége modelljénél és eseményvizsgálatánál, valamint a 4.4
-#  láncszámításánál volt (lásd a dolgozat végén a GMI-táblázatot, G1-G5).
+#  láncszámításánál volt (lásd a dolgozat végén a GMI-táblázatot, G1-G6).
 #  A kódot magam futtattam, és az eredményeket a dolgozat számaival egyeztettem.
 
 

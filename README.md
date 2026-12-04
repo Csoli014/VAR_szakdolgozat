@@ -36,4 +36,4 @@ A kód az eredménytáblákat az `eredmenyek`, az ábrákat az `abrak` mappába 
 
 ## GMI-használat
 
-A generatív MI (Claude, Anthropic) használatát a dolgozat végén található táblázat részletezi (G1-G5). A kódban a 4.3 és a 4.4 szakasz fejléce is jelzi.
+A generatív MI (Claude, Anthropic) használatát a dolgozat végén található táblázat részletezi (G1-G6). A kódban a 4.3 és a 4.4 szakasz fejléce is jelzi.
