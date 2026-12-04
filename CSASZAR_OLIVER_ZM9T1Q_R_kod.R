@@ -25,7 +25,8 @@
 # ==============================================================================
 
 # ---- Csomagok (a hiányzókat egyszer telepíti) -------------------------------
-csomagok <- c("readr", "ggplot2", "car", "lmtest", "writexl", "scales", "readxl")
+csomagok <- c("readr", "ggplot2", "car", "lmtest", "writexl", "scales", "readxl",
+              "rstudioapi")
 hianyzo  <- csomagok[!csomagok %in% rownames(installed.packages())]
 if (length(hianyzo) > 0) install.packages(hianyzo)
 
@@ -38,8 +39,18 @@ library(scales)    # tengelyfeliratok formázása
 library(readxl)    # Excel-táblák visszaolvasása (4.5)
 
 # ---- Munkakönyvtár ------------------------------------------------------------
-# Ezt a mappát (ahol a kód és az adatok mappa van) a saját gépen kell megadni.
-setwd("C:/Users/Asus/Documents/Szakdoga/Feltöltés/R kód")
+# RStudióban a kód saját mappáját állítja be munkakönyvtárnak (ahol az adatok
+# mappa is van), így a letöltött mappa bárhol lehet a gépen.
+if (requireNamespace("rstudioapi", quietly = TRUE) && rstudioapi::isAvailable()) {
+  kod_utvonal <- rstudioapi::getSourceEditorContext()$path
+  if (nzchar(kod_utvonal)) setwd(dirname(kod_utvonal))
+}
+# Ha nem RStudióból fut, itt kézzel is megadható a mappa:
+# setwd("C:/.../VAR_szakdolgozat")
+if (!dir.exists("adatok")) {
+  stop("Nem találom az 'adatok' mappát. A munkakönyvtár legyen a kód mappája ",
+       "(RStudióban: Session > Set Working Directory > To Source File Location).")
+}
 dir.create("eredmenyek", showWarnings = FALSE)
 dir.create("abrak", showWarnings = FALSE)
 

@@ -22,8 +22,8 @@ Konzulens: Ágoston Kolos Csaba
 
 1. Töltsd le a tárhelyet (Code gomb, majd Download ZIP), és csomagold ki.
 2. Nyisd meg a `CSASZAR_OLIVER_ZM9T1Q_R_kod.R` fájlt RStudióban.
-3. A kód elején a `setwd(...)` sorban add meg a kicsomagolt mappa elérési útját.
-4. Futtasd a teljes kódot. A hiányzó csomagokat a kód az elején telepíti (readr, ggplot2, car, lmtest, writexl, scales, readxl).
+3. A kód RStudióban magától a saját mappáját állítja be munkakönyvtárnak, ezért elég a teljes kódot futtatni (Ctrl+Shift+Enter). Ha más környezetből futtatod, a kód elején lévő `setwd(...)` sorban add meg a kicsomagolt mappa elérési útját.
+4. Futtasd a teljes kódot. A hiányzó csomagokat a kód az elején telepíti (readr, ggplot2, car, lmtest, writexl, scales, readxl, rstudioapi).
 
 A kód az eredménytáblákat az `eredmenyek`, az ábrákat az `abrak` mappába menti, ezeket magától létrehozza. R 4.3.3 verzióval ellenőrizve.
 
